@@ -19,10 +19,18 @@
 
 - 📫 How to reach me **srshuvo6567@gmail.com**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<br/>
+
+<!--- socials --->
+## <img src="https://media2.giphy.com/media/65qzUZckzeWG1wugLW/giphy.webp" width="35"><b> Connect with me:</b>
+
+<div>
+  <p align="left">
 <a href="https://linkedin.com/in/nazmulhassanshuvo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="nazmulhassanshuvo" height="30" width="40" /></a>
 </p>
+</div>
+
+<br/>
 
 <!--- technology --->
 ##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
