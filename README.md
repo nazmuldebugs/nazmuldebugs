@@ -2,15 +2,17 @@
   <img src="./GitHub_Banner_v5.png" width="100%" />
 </p>
 <h1 align="center">Hi 👋, I'm Nazmul Hassan Shuvo</h1>
-<p align="center">I am a versatilist and easily adapt to different hats (Full Stack Web Developer 🌐, App Developer 📱, ML Engineer 🤖 or beginner level Designer 🎨) depending on what the project requires. I love exploring new tech stack 💻 and leveraging them to build cool stuffs 🛠️.</p>
-
-- 🔭 I’m currently working on **a mini-audio-player**
+<p align="center">I am a versatilist and easily adapt to different hats (Full Stack Web Developer, App Developer, ML Engineer or beginner level Designer 🎨) depending on what the project requires. I love exploring new tech stack and leveraging them to build cool stuff.</p>
 
 - 🌱 I’m currently learning **Typescript;**
 
-- 📝 Feel free to ping me on [Linkedin](www.linkedin.com/in/nazmulhassanshuvo)
+- 🔭 I’m currently working on a **mini-audio-player**
 
 - 💬 Ask me about **anything tech related, I am happy to help;**
+
+- 📚   When I am free, I read fantasy and fiction novels.
+
+- 📝 Feel free to ping me on [Linkedin](www.linkedin.com/in/nazmulhassanshuvo)
 
 - 📫 How to reach me **srshuvo6567@gmail.com**
 
@@ -23,15 +25,15 @@
 ##  <img src="https://media4.giphy.com/media/KGhpQ5NMoWKQurlHwI/giphy.webp" width ="35"><b> TECHNOLOGY STACK:</b>
 
 ### Languages:
-![Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,graphql,py)
+![Languages](https://skillicons.dev/icons?i=html,css,javascript,typescript,py)
 ### CSS Frameworks & Libraries:
-![CSS Frameworks & Libraries](https://skillicons.dev/icons?i=tailwind,materialui,bootstrap)
+![CSS Frameworks & Libraries](https://skillicons.dev/icons?i=tailwind,bootstrap)
 
 ### JavaScript Frameworks & Libraries:
 ![JavaScript Frameworks & Libraries](https://skillicons.dev/icons?i=react,next,redux,nodejs,express)
 
 ### Database & Model:
-![Database & Model](https://skillicons.dev/icons?i=mongodb,mysql,postgres,prisma,supabase)
+![Database & Model](https://skillicons.dev/icons?i=mongodb,mysql,postgres)
 
 ### Deployment Platform:
 ![Deployment Platform](https://skillicons.dev/icons?i=vercel,netlify,firebase)
@@ -40,4 +42,4 @@
 ![Design & Graphics](https://skillicons.dev/icons?i=figma,ai,ps)
 
 ### Tools & Technologies:
-![Tools & Technologies](https://skillicons.dev/icons?i=windows,ubuntu,notion,git,github,vscode,postman,docker)
+![Tools & Technologies](https://skillicons.dev/icons?i=windows,ubuntu,notion,git,github,vscode,docker)
