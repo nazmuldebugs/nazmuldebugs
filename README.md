@@ -54,3 +54,7 @@
 
 ### Tools & Technologies:
 ![Tools & Technologies](https://skillicons.dev/icons?i=windows,ubuntu,notion,git,github,vscode,docker)
+
+![GitHub streak stats](https://streak-stats.demolab.com/?user=nazmuldebugs) 
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nazmuldebugs)](https://github.com/anuraghazra/github-readme-stats)
